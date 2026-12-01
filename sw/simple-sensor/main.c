@@ -20,7 +20,7 @@ void dump_sensor_data() {
 	has_sensor_data = 0;
 
 	for (int i = 0; i < 64; ++i) {
-		*TERMINAL_ADDR = *(SENSOR_INPUT_ADDR + i) % 92 + 32;
+		*TERMINAL_ADDR = *(SENSOR_INPUT_ADDR + i);
 	}
 	*TERMINAL_ADDR = '\n';
 }

@@ -89,7 +89,7 @@ struct SimpleSensor2 : public sc_core::sc_module {
 					n = rand() % 26 + 65;
 				} else {
 					// fallback for all other filter values
-					n = rand();  // random char
+					n = rand() % 92 + 32;  // random printable char
 				}
 			}
 
